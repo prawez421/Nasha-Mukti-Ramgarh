@@ -3,7 +3,7 @@ import { Phone } from 'lucide-react';
 
 // Humne yahan 'text' aur 'phoneNumber' ko as a prop pass kiya hai
 // Default values bhi set kar di hain taaki agar kuch na bhein toh error na aaye
-function Button({ text = "Call Now", phoneNumber = "9239003081" }) {
+function Button({ text , phoneNumber}) {
   return (
     <a 
       href={`tel:${phoneNumber}`} 
