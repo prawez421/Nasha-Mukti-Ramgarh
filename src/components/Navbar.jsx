@@ -12,13 +12,13 @@ const Navbar = function () {
     { name: 'About Us', path: '/about' },
     { name: 'Facilities', path: '/facilities' },
     { name: 'Gallery', path: '/gallery' },
-    { name: 'Our Team', path: '/team' },
+    { name: 'OurTeam', path: '/OurTeam' },
     { name: 'Contact', path: '/contact' }
   ];
 
   return (
     // NORMAL FONT VARIANT: 'font-sans' standard sans-serif system fonts use karega jo bilkul normal aur clean dikhte hain
-    <nav className="w-full py-4 px-4 md:px-8 flex items-center justify-between bg-white text-slate-700 z-50 border-b shadow-black/40 border-slate-100 shadow-sm font-sans ">
+    <nav className="sticky top-0 w-full  py-4 px-4 md:px-8 flex items-center justify-between bg-white text-slate-700 z-50 border-b shadow-black/40 border-slate-100 shadow-sm font-sans ">
       
       {/* Logo & Title */}
       <div className='flex items-center gap-3'>
